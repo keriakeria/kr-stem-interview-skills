@@ -30,3 +30,7 @@ python3 ~/.claude/skills/kr-pt-interview/scripts/pt_problem.py selftest
 - AI로 쓴 자소서를 감점하거나 금지하는 회사가 있습니다. 공고의 규정을 확인하세요.
 
 이 스킬은 Claude와 함께 만들었습니다.
+
+## 라이선스
+
+[MIT](LICENSE)
