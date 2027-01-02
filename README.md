@@ -1,38 +1,44 @@
-# 한국 이공계 취업 면접 스킬
+# Korean STEM Job Interview Skills
 
-한국어 | [English](README.en.md)
+Three Claude Code skills for new graduates applying to science and engineering jobs in Korea. They don't write your application for you. They **evaluate your answers and help you practice**.
 
-이공계 신입 지원자를 위한 Claude Code 스킬 3개입니다. 자소서를 대신 써 주는 도구가 아니라 **평가받고 연습하는 도구**입니다.
+The skills are written in Korean and made for Korean-language applications and interviews.
 
-| 스킬 | 하는 일 | 이렇게 말하세요 |
+| Skill | What it does | Try saying |
 |---|---|---|
-| `kr-review-panel` | 가상 심사관 5명이 자소서나 면접 답변을 읽고 합격·보류·불합격과 피드백을 줍니다. 글은 고치지 않고, 반영할 곳은 본인이 고릅니다 | "이 자소서 심사해줘" |
-| `kr-pt-interview` | 가상의 불량 자료를 내고, 발표를 들은 뒤 꼬리질문과 피드백을 줍니다. 식각·증착·포토·화학·배터리 | "식각 PT 면접 연습하자" |
-| `kr-major-interview` | 전공 주제 하나를 정의 → 원리 → 변수 → 한계 → 현장 순서로 파고들어 막히는 곳을 찾습니다 | "ALD 전공 면접 깊게 해줘" |
+| `kr-review-panel` | Five simulated reviewers read your cover letter or interview answer, then give a pass, hold or fail verdict with feedback. It doesn't rewrite your text; you choose which feedback to apply. | "이 자소서 심사해줘" (Review this cover letter) |
+| `kr-pt-interview` | Gives you made-up defect data, listens to your presentation, then asks follow-up questions and gives feedback. Covers etching, deposition, photolithography, chemistry and batteries. | "식각 PT 면접 연습하자" (Let's practice an etching presentation interview) |
+| `kr-major-interview` | Digs into one technical topic, from definition to principle, variables, limits and real-world use, to find where you get stuck. | "ALD 전공 면접 깊게 해줘" (Give me an in-depth technical interview on ALD) |
 
-## 설치
+## Installation
 
-`skills` 안의 폴더 3개를 `~/.claude/skills/`에 복사합니다. Windows에서는 `C:\Users\<사용자 이름>\.claude\skills\`입니다. 새 대화를 열면 쓸 수 있습니다.
+Copy the three folders inside `skills` to `~/.claude/skills/`. On Windows, that is `C:\Users\<username>\.claude\skills\`. Start a new conversation to use them.
 
-`kr-pt-interview`의 자료 문제에는 Python 3이 필요합니다. 추가 패키지는 없습니다. 잘 작동하는지는 이렇게 확인합니다.
+The data problems in `kr-pt-interview` need Python 3, with no extra packages. To check that it works, run:
+
+macOS, Linux, Git Bash:
 
 ```
 python3 ~/.claude/skills/kr-pt-interview/scripts/pt_problem.py selftest
 ```
 
-`python3` 명령이 없으면 `python`으로 바꿔 실행하세요.
+Windows PowerShell:
 
-## 알아 두세요
+```
+py -3 "$HOME/.claude/skills/kr-pt-interview/scripts/pt_problem.py" selftest
+```
 
-- **판정은 가상입니다.** 실제 회사의 기준이나 합격 가능성이 아닙니다. 점수와 합격률은 일부러 내지 않습니다.
-- PT 문제의 자료는 모두 만들어 낸 숫자입니다. 특정 회사의 기출이 아닙니다.
-- 전공 채점 기준에는 출처를 확인하지 못한 내용이 있고, 파일에 표시해 두었습니다. 틀린 곳이 있을 수 있습니다.
-- 심사 기준에 쓴 설문은 2014~2025년 자료입니다. 지원할 때는 현재 공고를 확인하세요.
-- 자소서를 붙여 넣으면 그 내용은 사용하는 AI 서비스로 전송됩니다. 연락처 같은 개인 정보는 지우고 쓰세요.
-- AI로 쓴 자소서를 감점하거나 금지하는 회사가 있습니다. 공고의 규정을 확인하세요.
+## Before you use them
 
-이 스킬은 Claude와 함께 만들었습니다.
+- **The verdicts are simulated.** They don't reflect any company's actual criteria or your chances of being hired. The skills deliberately give no scores or pass rates.
+- All data in the presentation problems is made up. None of it comes from a real company's past interviews.
+- Some of the technical grading criteria come from sources that could not be verified. These are marked in the files, and there may be mistakes.
+- The surveys behind the review criteria date from 2014 to 2025. Check the current job posting when you apply.
+- Any cover letter you paste is sent to the AI service you use. Remove contact details and other personal information first.
+- Some companies penalize or ban cover letters written with AI. Check the rules in the job posting.
 
-## 라이선스
+These skills were made with Claude.
+
+## License
 
 [MIT](LICENSE)
